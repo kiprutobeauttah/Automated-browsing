@@ -1,5 +1,12 @@
 # Selenium Browsing Bot
 
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![Selenium](https://img.shields.io/badge/selenium-4.16.0-green.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Code Style](https://img.shields.io/badge/code%20style-black-000000.svg)
+![Maintenance](https://img.shields.io/badge/maintained-yes-green.svg)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
 A professional web automation framework built with Selenium WebDriver, featuring a modular architecture with separation of concerns, comprehensive error handling, and logging.
 
 ## Architecture
